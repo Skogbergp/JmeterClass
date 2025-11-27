@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        JAVA_HOME = 'C:\\Program Files\\Java\\jdk-17'
+        JAVA_HOME = "C:\\Program Files\\Amazon Corretto\\jdk21.0.8_9"
         JMETER_HOME = 'C:\\Tools\\apache-jmeter-5.6.3'
         PATH = "${JAVA_HOME}\\bin;${JMETER_HOME}\\bin;${env.PATH}"
     }
